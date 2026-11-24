@@ -1,0 +1,6 @@
+{
+  "name": "StoryAI",
+  "description": "Advanced Roleplay & Interactive Chat Studio with multi-character groups, world lorebooks, and AI scene generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

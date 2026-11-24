@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-serif: 'Lora', Georgia, serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+    --story-bg: #09090b;
+    --story-surface: #121215;
+    --story-surface-alt: #18181b;
+    --story-border: #27272a;
+    --story-accent: #7c3aed;
+    --story-accent-hover: #8b5cf6;
+    --story-accent-soft: rgba(124, 58, 237, 0.16);
+    --story-accent-text: #c4b5fd;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--story-bg);
+    color: #e2e8f0;
+    transition: background-color 300ms ease, color 300ms ease;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.font-narrative {
+  font-family: var(--font-serif);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.story-bg {
+  background-color: var(--story-bg);
+  transition: background-color 300ms ease;
+}
+
+.story-surface {
+  background-color: var(--story-surface);
+  border-color: var(--story-border);
+  transition: background-color 300ms ease, border-color 300ms ease;
+}
+
+.story-surface-alt {
+  background-color: var(--story-surface-alt);
+  border-color: var(--story-border);
+  transition: background-color 300ms ease, border-color 300ms ease;
+}
+
+.story-accent-btn {
+  background-color: var(--story-accent);
+  color: #ffffff;
+  transition: background-color 200ms ease, transform 150ms ease;
+}
+
+.story-accent-btn:hover:not(:disabled) {
+  background-color: var(--story-accent-hover);
+}
+
+.story-accent-soft {
+  background-color: var(--story-accent-soft);
+  border-color: var(--story-accent);
+  color: var(--story-accent-text);
+}
+
+.story-accent-text {
+  color: var(--story-accent-text);
+}
+
+.story-border {
+  border-color: var(--story-border);
+}
+
+.story-range {
+  accent-color: var(--story-accent);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.22);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.4);
+}

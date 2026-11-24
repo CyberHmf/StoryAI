@@ -1,0 +1,24 @@
+services:
+  story-ai:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: story-ai
+    restart: unless-stopped
+    ports:
+      - "${PORT:-2568}:3000"
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      APP_URL: ${APP_URL:-}
+      AUTH_TOKEN: ${AUTH_TOKEN:-}
+    volumes:
+      - ./data:/app/data
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    networks:
+      - ai_roleplay_net
+
+networks:
+  ai_roleplay_net:
+    external: true
