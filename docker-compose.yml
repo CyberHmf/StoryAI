@@ -6,7 +6,9 @@ services:
     container_name: story-ai
     restart: unless-stopped
     ports:
-      - "${PORT:-2568}:3000"
+      # Écoute uniquement en local par défaut. Pour exposer sur votre réseau,
+      # remplacez par "${PORT:-2568}:3000" ET définissez AUTH_TOKEN.
+      - "127.0.0.1:${PORT:-2568}:3000"
     environment:
       NODE_ENV: production
       PORT: 3000
@@ -16,9 +18,3 @@ services:
       - ./data:/app/data
     extra_hosts:
       - "host.docker.internal:host-gateway"
-    networks:
-      - ai_roleplay_net
-
-networks:
-  ai_roleplay_net:
-    external: true

@@ -551,7 +551,7 @@ export const ProviderModelPicker: React.FC<ProviderModelPickerProps> = ({
         <div className="space-y-2.5">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <h3 className="text-xs font-semibold uppercase tracking-wider text-slate-300">
-              1. Vos clés API (coffre serveur chiffré · zéro clé dans le navigateur)
+              1. Vos clés API (coffre serveur protégé · zéro clé dans le navigateur)
             </h3>
             <span className="text-[11px] text-slate-400">
               Les mêmes clés alimenteront la configuration Images à l’étape suivante

@@ -9,3 +9,6 @@ public/assets/aistudio/
 *.log
 .env*
 !.env.example
+
+# Surcharge Docker locale (réseau perso, ports...)
+docker-compose.override.yml
